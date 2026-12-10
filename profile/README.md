@@ -1,4 +1,4 @@
-![DevDir banner](https://raw.githubusercontent.com/devdirbr/.github/main/assets/images/devdir-banner_pt.jpeg)
+![DevDir banner](https://raw.githubusercontent.com/devdirbr/.github/main/assets/images/devdir-banner_pt_1500x500.jpeg)
 
 <p align="right">✆ <a href="https://wa.me/5511941062547?text=Me%20adicione">WhatsApp</a> | <a href="https://t.me/teknolista?text=Me%20adicione">Telegram</a></p>
 
